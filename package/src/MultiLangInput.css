@@ -1,0 +1,62 @@
+.multi-lang-input {
+  /* border: 1px solid #ddd; */
+  /* border-radius: 8px; */
+  /* padding: 10px; */
+  width: 100%;
+  /* font-family: Arial, sans-serif; */
+}
+
+.ml-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+.ml-required {
+  color: red;
+}
+
+.ml-input-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px;
+  position: relative;
+  gap: 8px;
+}
+
+.ml-lang-tag {
+  background: #e0e0e0;
+  color: #333;
+  font-size: 12px;
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.ml-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  padding: 6px;
+}
+
+.ml-select {
+  min-width: 150px;
+  flex: 1;
+}
+
+.ml-clear-btn {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  color: #888;
+}
+
+.ml-clear-btn:hover {
+  color: #333;
+}
